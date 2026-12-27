@@ -1,0 +1,9 @@
+# İşletim sistemi ve geçici dosyalar
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# After Effects önbellek / geçici klasörleri (proje medyasını değil)
+Adobe After Effects Auto-Save/
+*.aepx
